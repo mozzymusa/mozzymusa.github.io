@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mozzymusa.boardcutting",
+      "sha256_cert_fingerprints": [
+        "B7:85:32:EA:21:EC:FE:A5:E2:CB:F8:F7:B5:E6:6D:60:15:C2:B4:E9:C1:DD:51:90:FF:11:32:54:5E:83:71:59"
+      ]
+    }
+  }
+]
