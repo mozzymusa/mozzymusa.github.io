@@ -5,7 +5,9 @@
       "namespace": "android_app",
       "package_name": "io.github.mozzymusa.boardcutting",
       "sha256_cert_fingerprints": [
-        "B7:85:32:EA:21:EC:FE:A5:E2:CB:F8:F7:B5:E6:6D:60:15:C2:B4:E9:C1:DD:51:90:FF:11:32:54:5E:83:71:59"
+        "B7:85:32:EA:21:EC:FE:A5:E2:CB:F8:F7:B5:E6:6D:60:15:C2:B4:E9:C1:DD:51:90:FF:11:32:54:5E:83:71:59",
+        "4A:64:F1:2F:C4:CC:01:95:49:EA:97:44:7C:3E:DF:32:B4:A1:CD:DC:7A:32:50:71:63:7F:FD:7F:88:8F:6A:68",
+        "B9:E0:30:F8:67:A1:A5:66:F7:D5:78:F7:07:88:EB:C1:FA:1E:F8:46:72:BE:9C:32:72:2B:DD:FD:B3:F0:2A:18"
       ]
     }
   }
